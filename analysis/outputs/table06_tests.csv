@@ -1,0 +1,4 @@
+test,chi2,df,p_value,cramers_v,n,n_strata,oddsratio_pooled,or_ci_lo,or_ci_hi,null_chi2,null_p_value,homogeneity_chi2,homogeneity_p_value,n_wet,n_dry,ksi_wet_pct,ksi_dry_pct,risk_difference_pp,risk_difference_ci_lo,risk_difference_ci_hi
+chi-square surface x KSI,73.94170771510007,4.0,3.3358963005305156e-15,0.012117754354628698,503553.0,,,,,,,,,,,,,,,
+Mantel-Haenszel wet/dry by density,,,,,,4.0,1.002252082942521,0.9866996448112375,1.0180496598382698,0.07963937845522984,0.777786709854685,73.12433314892127,8.881784197001252e-16,,,,,,,
+Wet vs dry overall,,,,,,,,,,,,,,114197.0,360696.0,24.300988642433687,23.625435269589904,0.6755533728437846,0.39077162432615176,0.9603351213614174

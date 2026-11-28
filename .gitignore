@@ -1,0 +1,5 @@
+# large / regenerated data files - not committed
+data/raw/*.csv
+data/processed/*.csv
+*.h5
+*.hdf5

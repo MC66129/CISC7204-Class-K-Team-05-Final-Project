@@ -1,0 +1,12 @@
+sample,n
+"All reported collisions, 2021-2025",513801
+With valid road-surface code (GB surface sample),503553
+England & Wales with density attached,493214
+Surface-valid density sample,482971
+Valid model covariates (density model sample),482952
+Weather-defined robustness sample,452066
+Injury-based reporting subsample,284019
+Local-authority density sample,482952
+Scotland rows (surface only),20530
+Rows excluded for surface -1/9,10248
+Rows without density (Scotland + invalid LSOA),20587

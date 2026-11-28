@@ -1,0 +1,12 @@
+PUBLIC GITHUB REPOSITORY URL
+============================
+
+PASTE THE FINAL PUBLIC REPOSITORY URL BELOW THIS LINE.
+
+Example:
+https://github.com/<account>/cisc7204-Class_K-Team_05-FinalProject
+
+The repository must contain all necessary components of the team project:
+data/, notebooks/, analysis/, docs/, visuals/, README.md and requirements.txt.
+
+IMPORTANT: Do not submit this archive until this file contains a real public URL.

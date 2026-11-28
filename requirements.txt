@@ -1,0 +1,16 @@
+# Python dependencies for the CISC7204 Team 05 data pipeline and analysis.
+# These are the versions in the CSP Jupyter kernel used to build and run the
+# analysis on 2026-11-02. Install with:
+#   C:\Users\Lenovo\.conda\envs\CSP\python.exe -m pip install -r requirements.txt
+
+pandas==3.0.5
+numpy==2.3.3
+scipy==1.16.2
+statsmodels==0.15.0
+matplotlib==3.10.7
+seaborn==0.13.2
+openpyxl==3.1.5
+requests==2.34.2
+nbformat==5.11.1
+nbconvert==7.17.1
+ipykernel==6.30.1

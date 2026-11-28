@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-02T06:21:52.744860+00:00",
+  "python": "3.13.7 | packaged by Anaconda, Inc. | (main, Sep  9 2025, 19:54:37) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pandas": "3.0.5",
+  "numpy": "2.3.3",
+  "scipy": "1.16.2",
+  "statsmodels": "0.15.0",
+  "inputs": {
+    "collisions": "data\\processed\\collisions_analysis.csv",
+    "lsoa_density": "data\\processed\\lsoa_density_2021.csv"
+  },
+  "samples": {
+    "All reported collisions, 2021-2025": 513801,
+    "With valid road-surface code (GB surface sample)": 503553,
+    "England & Wales with density attached": 493214,
+    "Surface-valid density sample": 482971,
+    "Valid model covariates (density model sample)": 482952,
+    "Weather-defined robustness sample": 452066,
+    "Injury-based reporting subsample": 284019,
+    "Local-authority density sample": 482952,
+    "Scotland rows (surface only)": 20530,
+    "Rows excluded for surface -1/9": 10248,
+    "Rows without density (Scotland + invalid LSOA)": 20587
+  },
+  "primary_model": {
+    "n": 482952,
+    "df_model": 34,
+    "pseudo_r2": 0.015722670031536934,
+    "log_likelihood": -260618.10756428688,
+    "aic": 521306.21512857376,
+    "converged": true,
+    "condition_number": 180.74008059856527
+  },
+  "primary_interaction_wald": {
+    "chi2": 60.64292931384577,
+    "p_value": 4.284277473907857e-13,
+    "df": 3
+  }
+}
