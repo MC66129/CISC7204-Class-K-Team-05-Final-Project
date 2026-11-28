@@ -1,12 +1,11 @@
 PUBLIC GITHUB REPOSITORY URL
 ============================
 
-PASTE THE FINAL PUBLIC REPOSITORY URL BELOW THIS LINE.
+https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project
 
-Example:
-https://github.com/<account>/cisc7204-Class_K-Team_05-FinalProject
-
-The repository must contain all necessary components of the team project:
-data/, notebooks/, analysis/, docs/, visuals/, README.md and requirements.txt.
-
-IMPORTANT: Do not submit this archive until this file contains a real public URL.
+The repository contains the project components: README.md, requirements.txt,
+notebooks/, analysis/, docs/, visuals/ and the data documentation (data/README.md,
+docs/README_DATASETS.md). The large raw and processed CSV files are excluded from
+version control because of GitHub's file-size limit; they are shipped in full inside
+this archive under data/raw/ and data/processed/, and data/raw/download_manifest.json
+records where each source file was obtained.

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "dft_collisions_last_5_years.csv",
+    "role": "primary collisions",
+    "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-last-5-years.csv",
+    "description": "DfT STATS19 collision-level data, last 5 years (2021-2025), 513,801 rows x 44 columns",
+    "licence": "Open Government Licence v3.0",
+    "path": "data/raw/dft_collisions_last_5_years.csv",
+    "bytes": 97669586,
+    "sha256": "06a03c0e5504175e23ed98e3e0b4767ac61d396c073405a1bddab9339c18f948",
+    "retrieved_utc": "2026-11-01T18:38:48.564915+00:00"
+  },
+  {
+    "name": "dft_data_guide_2025.xlsx",
+    "role": "code book",
+    "url": "https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+    "description": "DfT road safety open data guide 2025 (code book for severity, surface, weather, LSOA, injury-based flag)",
+    "licence": "Open Government Licence v3.0",
+    "path": "data/raw/dft_data_guide_2025.xlsx",
+    "bytes": 85112,
+    "sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+    "retrieved_utc": "2026-11-01T18:38:49.671790+00:00"
+  },
+  {
+    "name": "ons_lsoa11_lsoa21_best_fit.csv",
+    "role": "geography harmonisation",
+    "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LSOA11_LSOA21_LAD22_EW_LU_v2/FeatureServer/0",
+    "description": "ONS best-fit lookup: LSOA 2011 to LSOA 2021 to LAD 2022, England and Wales (34,753 LSOA11 rows)",
+    "licence": "Open Government Licence v3.0",
+    "path": "data/raw/ons_lsoa11_lsoa21_best_fit.csv",
+    "bytes": 2653270,
+    "sha256": "a6a323f20c775fb97d3f25f01173fc9359b97c2170be0682f3ad510cd1c176e3",
+    "retrieved_utc": "2026-11-01T18:45:20.939810+00:00"
+  },
+  {
+    "name": "ons_lsoa_density_mid2020_2011lsoa.xlsx",
+    "role": "validation only",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareapopulationdensity/mid2020sape23dt11/sape23dt11mid2020lsoapopulationdensity.xlsx",
+    "description": "ONS LSOA 2011 population density, mid-2020 (England and Wales); used only to validate the 2011-to-2021 harmonisation",
+    "licence": "Open Government Licence v3.0",
+    "path": "data/raw/ons_lsoa_density_mid2020_2011lsoa.xlsx",
+    "bytes": 2079357,
+    "sha256": "f58343d5e6fd57c4df047e5ac663d41768bf37579d58203611d32137685cd0fd",
+    "retrieved_utc": "2026-11-01T18:45:20.941459+00:00"
+  },
+  {
+    "name": "ons_lsoa_density_mid2024.xlsx",
+    "role": "primary density",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/lowersuperoutputareapopulationdensity/mid2022revisednov2025tomid2024/sapelsoapopulationdensity20222024.xlsx",
+    "description": "ONS LSOA 2021 population density, mid-2022 revised to mid-2024 (England and Wales), 35,672 LSOAs",
+    "licence": "Open Government Licence v3.0",
+    "path": "data/raw/ons_lsoa_density_mid2024.xlsx",
+    "bytes": 3774920,
+    "sha256": "9d99482c3bb1a9435c92eda96613d8b6303e01641767d5cc3d2200e2d7b9a5ad",
+    "retrieved_utc": "2026-11-01T18:38:51.995752+00:00"
+  }
+]

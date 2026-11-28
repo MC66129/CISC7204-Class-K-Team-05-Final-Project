@@ -13,9 +13,9 @@
 cisc7204-Class_K-Team_05-FinalProjectArchive/
   README.md                     <- this file
   requirements.txt
-  GITHUB_URL.txt                <- paste the public repository URL here
+  GITHUB_URL.txt                <- public repository URL
   data/
-    README_DATASETS.md
+    README.md                   <- short description of every data file
     raw/                        <- full raw data
     processed/                  <- analysis-ready data
   notebooks/
@@ -43,15 +43,15 @@ cisc7204-Class_K-Team_05-FinalProjectArchive/
 
 ## 2. Installation
 
-The analysis was built with the CSP Python 3.13 environment.
+The analysis was built and tested with Python 3.13; any Python 3.11+ environment
+with the packages in `requirements.txt` should reproduce it.
 
 ```powershell
 cd cisc7204-Class_K-Team_05-FinalProjectArchive
-& 'C:\Users\Lenovo\.conda\envs\CSP\python.exe' -m pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-If the CSP environment is not available, any Python 3.11+ environment with the
-packages in `requirements.txt` should work. The exact tested versions are pinned.
+The exact package versions used are pinned in `requirements.txt`.
 
 ---
 
@@ -70,7 +70,7 @@ visual checklist.
 ### Option B — run the batch pipeline
 
 ```powershell
-& 'C:\Users\Lenovo\.conda\envs\CSP\python.exe' -m analysis.run_analysis
+python -m analysis.run_analysis
 ```
 
 This writes all tables, figures and model summaries to `analysis/outputs/`.
@@ -80,8 +80,8 @@ This writes all tables, figures and model summaries to `analysis/outputs/`.
 The raw data are included, so this is optional:
 
 ```powershell
-& 'C:\Users\Lenovo\.conda\envs\CSP\python.exe' tools\build_dataset.py
-& 'C:\Users\Lenovo\.conda\envs\CSP\python.exe' tools\validate_data.py
+python tools\build_dataset.py
+python tools\validate_data.py
 ```
 
 ---
@@ -110,7 +110,9 @@ Coverage:
 
 ## 5. Notebook and Cairo visual explanations
 
-The main notebook is `notebooks/01_team05_analysis.ipynb`.
+The main notebook is `notebooks/01_team05_analysis.ipynb`. A second copy,
+`analysis/team05_analysis.ipynb`, is the build output of `analysis/build_notebook.py`
+and is byte-for-byte the same content; **open the copy under `notebooks/`**.
 
 Section 9 contains the four figures and, for **each figure**, markdown answers to
 the five required Cairo questions:
@@ -127,18 +129,14 @@ A standalone summary is also in `docs/CAIRO_VISUAL_CHECKLIST.md`.
 
 ## 6. GitHub repository URL
 
-The course requires a **public GitHub repository** containing the project
-components. Paste the URL into `GITHUB_URL.txt` before submission.
+**Public repository:** <https://github.com/MC66129/CISC7204-Class-K-Team-05-Final-Project>
 
-Suggested repository name:
-
-```text
-cisc7204-Class_K-Team_05-FinalProject
-```
-
-The repository should contain the same top-level folders as this archive
-(`data/`, `notebooks/`, `analysis/`, `docs/`, `visuals/`, `README.md`,
-`requirements.txt`).
+The same URL is recorded in `GITHUB_URL.txt`. The repository mirrors the top-level
+folders of this archive (`notebooks/`, `analysis/`, `docs/`, `visuals/`, `README.md`,
+`requirements.txt`) together with the data documentation. The large raw and processed
+CSV files are excluded from version control because of GitHub's 100 MB per-file limit;
+they are shipped in full here under `data/raw/` and `data/processed/`, and
+`data/raw/download_manifest.json` records where each source file came from.
 
 ---
 
@@ -174,4 +172,3 @@ effect.
 
 Data are Open Government Licence v3.0. Cite DfT, ONS and the ONS Open Geography
 Portal as appropriate. The analysis code is provided for coursework use.
-# CISC7204-Class-K-Team-05-Final-Project

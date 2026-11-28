@@ -1,0 +1,306 @@
+{
+  "rows": 513801,
+  "unique_collision_index": 513801,
+  "duplicate_collision_index": 0,
+  "years": {
+    "2021": 101087,
+    "2022": 106004,
+    "2023": 104258,
+    "2024": 100927,
+    "2025": 101525
+  },
+  "countries": {
+    "E": 477483,
+    "S": 20530,
+    "W": 15788
+  },
+  "density_rows": 35672,
+  "density_unique_lsoa": 35672,
+  "density_missing": 0,
+  "lsoa_mapping_by_year": [
+    {
+      "collision_year": 2021,
+      "direct_2021": 0,
+      "lookup_2011_to_2021": 97168,
+      "missing_or_invalid": 3919
+    },
+    {
+      "collision_year": 2022,
+      "direct_2021": 0,
+      "lookup_2011_to_2021": 101856,
+      "missing_or_invalid": 4148
+    },
+    {
+      "collision_year": 2023,
+      "direct_2021": 0,
+      "lookup_2011_to_2021": 100013,
+      "missing_or_invalid": 4245
+    },
+    {
+      "collision_year": 2024,
+      "direct_2021": 96759,
+      "lookup_2011_to_2021": 0,
+      "missing_or_invalid": 4168
+    },
+    {
+      "collision_year": 2025,
+      "direct_2021": 97418,
+      "lookup_2011_to_2021": 0,
+      "missing_or_invalid": 4107
+    }
+  ],
+  "e_w_rows": 493271,
+  "e_w_with_lsoa21": 493214,
+  "e_w_with_density": 493214,
+  "density_join_rate": 0.999884,
+  "scotland_rows": 20530,
+  "scotland_with_density": 0,
+  "gb_surface_sample": 503553,
+  "density_analysis_sample": 482971,
+  "surface_missing": 10248,
+  "density_missing_all": 20587,
+  "lsoa_quartile_counts": {
+    "Q1 lowest": 8918,
+    "Q2": 8918,
+    "Q3": 8918,
+    "Q4 highest": 8918
+  },
+  "lsoa_quartile_medians": {
+    "Q1 lowest": 283.99,
+    "Q2": 2440.84,
+    "Q3": 4694.79,
+    "Q4 highest": 8689.87
+  },
+  "weather_surface_rows": [
+    {
+      "weather": "fine_high_wind",
+      "n": 4472,
+      "dry": 61.72,
+      "flood": 0.25,
+      "frost_ice": 1.27,
+      "missing": 0.29,
+      "snow": 0.22,
+      "unknown": 0.34,
+      "wet_damp": 35.91
+    },
+    {
+      "weather": "fine_no_wind",
+      "n": 413632,
+      "dry": 85.62,
+      "flood": 0.02,
+      "frost_ice": 0.98,
+      "missing": 0.47,
+      "snow": 0.04,
+      "unknown": 0.22,
+      "wet_damp": 12.64
+    },
+    {
+      "weather": "fog_mist",
+      "n": 2128,
+      "dry": 20.86,
+      "flood": 0.0,
+      "frost_ice": 11.94,
+      "missing": 0.23,
+      "snow": 0.23,
+      "unknown": 0.23,
+      "wet_damp": 66.49
+    },
+    {
+      "weather": "missing",
+      "n": 12,
+      "dry": 8.33,
+      "flood": 8.33,
+      "frost_ice": 8.33,
+      "missing": 75.0,
+      "snow": 0.0,
+      "unknown": 0.0,
+      "wet_damp": 0.0
+    },
+    {
+      "weather": "other",
+      "n": 15955,
+      "dry": 55.37,
+      "flood": 0.1,
+      "frost_ice": 10.08,
+      "missing": 1.17,
+      "snow": 0.28,
+      "unknown": 1.02,
+      "wet_damp": 31.97
+    },
+    {
+      "weather": "rain_high_wind",
+      "n": 5173,
+      "dry": 0.91,
+      "flood": 4.21,
+      "frost_ice": 0.46,
+      "missing": 0.17,
+      "snow": 0.12,
+      "unknown": 0.25,
+      "wet_damp": 93.87
+    },
+    {
+      "weather": "rain_no_wind",
+      "n": 55834,
+      "dry": 2.41,
+      "flood": 0.77,
+      "frost_ice": 0.26,
+      "missing": 0.36,
+      "snow": 0.11,
+      "unknown": 0.33,
+      "wet_damp": 95.76
+    },
+    {
+      "weather": "snow_high_wind",
+      "n": 238,
+      "dry": 2.94,
+      "flood": 1.26,
+      "frost_ice": 19.75,
+      "missing": 0.42,
+      "snow": 52.1,
+      "unknown": 0.0,
+      "wet_damp": 23.53
+    },
+    {
+      "weather": "snow_no_wind",
+      "n": 1791,
+      "dry": 2.51,
+      "flood": 0.22,
+      "frost_ice": 22.67,
+      "missing": 0.56,
+      "snow": 46.9,
+      "unknown": 0.34,
+      "wet_damp": 26.8
+    },
+    {
+      "weather": "unknown",
+      "n": 14566,
+      "dry": 45.46,
+      "flood": 0.06,
+      "frost_ice": 0.6,
+      "missing": 7.82,
+      "snow": 0.05,
+      "unknown": 37.13,
+      "wet_damp": 8.88
+    }
+  ],
+  "weather_2_wet_surface_pct": 95.76,
+  "weather_1_dry_surface_pct": 85.62,
+  "rain_vs_fine": [
+    {
+      "weather_group": "fine_no_wind",
+      "n": 413632,
+      "ksi_pct": 24.738,
+      "fatal_pct": 1.521
+    },
+    {
+      "weather_group": "rain",
+      "n": 61007,
+      "ksi_pct": 24.241,
+      "fatal_pct": 1.477
+    }
+  ],
+  "injury_based": [
+    {
+      "collision_year": 2021,
+      "collision_injury_based": 0,
+      "n": 50929,
+      "ksi_pct": 18.589,
+      "fatal_pct": 1.178
+    },
+    {
+      "collision_year": 2021,
+      "collision_injury_based": 1,
+      "n": 50158,
+      "ksi_pct": 26.498,
+      "fatal_pct": 1.742
+    },
+    {
+      "collision_year": 2022,
+      "collision_injury_based": 0,
+      "n": 50275,
+      "ksi_pct": 19.246,
+      "fatal_pct": 1.162
+    },
+    {
+      "collision_year": 2022,
+      "collision_injury_based": 1,
+      "n": 55729,
+      "ksi_pct": 27.381,
+      "fatal_pct": 1.827
+    },
+    {
+      "collision_year": 2023,
+      "collision_injury_based": 0,
+      "n": 48241,
+      "ksi_pct": 19.185,
+      "fatal_pct": 1.182
+    },
+    {
+      "collision_year": 2023,
+      "collision_injury_based": 1,
+      "n": 56017,
+      "ksi_pct": 28.036,
+      "fatal_pct": 1.699
+    },
+    {
+      "collision_year": 2024,
+      "collision_injury_based": 0,
+      "n": 41630,
+      "ksi_pct": 19.685,
+      "fatal_pct": 1.086
+    },
+    {
+      "collision_year": 2024,
+      "collision_injury_based": 1,
+      "n": 59297,
+      "ksi_pct": 28.457,
+      "fatal_pct": 1.771
+    },
+    {
+      "collision_year": 2025,
+      "collision_injury_based": 0,
+      "n": 13677,
+      "ksi_pct": 21.379,
+      "fatal_pct": 1.535
+    },
+    {
+      "collision_year": 2025,
+      "collision_injury_based": 1,
+      "n": 87848,
+      "ksi_pct": 27.001,
+      "fatal_pct": 1.415
+    }
+  ],
+  "harmonisation": {
+    "n": 299037,
+    "spearman": 0.987794,
+    "quartile_exact_agreement": 0.924397,
+    "quartile_within_1": 0.99693
+  },
+  "surface_by_density": [
+    {
+      "density_q": "Q1 lowest",
+      "dry": 29.104,
+      "wet_damp": 27.632,
+      "gap_wet_minus_dry_pp": -1.472
+    },
+    {
+      "density_q": "Q2",
+      "dry": 23.089,
+      "wet_damp": 23.983,
+      "gap_wet_minus_dry_pp": 0.894
+    },
+    {
+      "density_q": "Q3",
+      "dry": 21.756,
+      "wet_damp": 23.593,
+      "gap_wet_minus_dry_pp": 1.837
+    },
+    {
+      "density_q": "Q4 highest",
+      "dry": 19.198,
+      "wet_damp": 19.509,
+      "gap_wet_minus_dry_pp": 0.311
+    }
+  ]
+}

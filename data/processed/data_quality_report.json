@@ -1,0 +1,149 @@
+{
+  "inputs": {
+    "collisions": "data\\raw\\dft_collisions_last_5_years.csv",
+    "density": "data\\raw\\ons_lsoa_density_mid2024.xlsx",
+    "lookup": "data\\raw\\ons_lsoa11_lsoa21_best_fit.csv"
+  },
+  "row_counts": {
+    "all_collisions": 513801,
+    "gb_surface_analysis": 503553,
+    "england_wales_with_density": 493214,
+    "density_analysis_sample": 482971,
+    "scotland_surface_only": 20530,
+    "surface_missing": 10248,
+    "density_missing": 20587
+  },
+  "years": {
+    "2021": 101087,
+    "2022": 106004,
+    "2023": 104258,
+    "2024": 100927,
+    "2025": 101525
+  },
+  "join_checks": {
+    "e_w_rows": 493271,
+    "e_w_with_lsoa21": 493214,
+    "e_w_with_density": 493214,
+    "scotland_rows_without_density": 20530,
+    "lsoa_match_methods": {
+      "lookup_2011_to_2021": 299037,
+      "direct_2021": 194177,
+      "missing_or_invalid": 20587
+    },
+    "density_quartile_lsoa_counts": {
+      "Q1 lowest": 8918,
+      "Q2": 8918,
+      "Q3": 8918,
+      "Q4 highest": 8918
+    }
+  },
+  "distributions": {
+    "surface": {
+      "dry": 374268,
+      "wet_damp": 120572,
+      "unknown": 6721,
+      "frost_ice": 6668,
+      "missing": 3527,
+      "snow": 1257,
+      "flood": 788
+    },
+    "weather": {
+      "fine_no_wind": 413632,
+      "rain_no_wind": 55834,
+      "other": 15955,
+      "unknown": 14566,
+      "rain_high_wind": 5173,
+      "fine_high_wind": 4472,
+      "fog_mist": 2128,
+      "snow_no_wind": 1791,
+      "snow_high_wind": 238,
+      "missing": 12
+    },
+    "density_by_collision": [
+      {
+        "density_q": "Q1 lowest",
+        "n": 164431,
+        "ksi": 0.28399146146407916,
+        "fatal": 0.025682505123729712,
+        "ksi_pct": 28.399,
+        "fatal_pct": 2.568
+      },
+      {
+        "density_q": "Q2",
+        "n": 101456,
+        "ksi": 0.23091783630342216,
+        "fatal": 0.011709509541081848,
+        "ksi_pct": 23.092,
+        "fatal_pct": 1.171
+      },
+      {
+        "density_q": "Q3",
+        "n": 90821,
+        "ksi": 0.21905726649123,
+        "fatal": 0.008169916649233108,
+        "ksi_pct": 21.906,
+        "fatal_pct": 0.817
+      },
+      {
+        "density_q": "Q4 highest",
+        "n": 136506,
+        "ksi": 0.1875082413959826,
+        "fatal": 0.0049961173867815335,
+        "ksi_pct": 18.751,
+        "fatal_pct": 0.5
+      }
+    ]
+  },
+  "by_year": [
+    {
+      "collision_year": 2021,
+      "n": 101087,
+      "surface_valid": 99632,
+      "density_valid": 97168,
+      "ksi": 0.22513280639449187,
+      "fatal": 0.014581499104731568,
+      "ksi_pct": 22.513,
+      "fatal_pct": 1.458
+    },
+    {
+      "collision_year": 2022,
+      "n": 106004,
+      "surface_valid": 104242,
+      "density_valid": 101856,
+      "ksi": 0.23522697256707295,
+      "fatal": 0.01511263725897136,
+      "ksi_pct": 23.523,
+      "fatal_pct": 1.511
+    },
+    {
+      "collision_year": 2023,
+      "n": 104258,
+      "surface_valid": 101577,
+      "density_valid": 100013,
+      "ksi": 0.23940608874139155,
+      "fatal": 0.014598400122772354,
+      "ksi_pct": 23.941,
+      "fatal_pct": 1.46
+    },
+    {
+      "collision_year": 2024,
+      "n": 100927,
+      "surface_valid": 98553,
+      "density_valid": 96759,
+      "ksi": 0.24838744835376064,
+      "fatal": 0.014882043457152199,
+      "ksi_pct": 24.839,
+      "fatal_pct": 1.488
+    },
+    {
+      "collision_year": 2025,
+      "n": 101525,
+      "surface_valid": 99549,
+      "density_valid": 97418,
+      "ksi": 0.2624378231962571,
+      "fatal": 0.014311745875400147,
+      "ksi_pct": 26.244,
+      "fatal_pct": 1.431
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                    ksi   No. Observations:               482971
+Model:                          Logit   Df Residuals:                   482939
+Method:                           MLE   Df Model:                           31
+Date:                Mon, 02 Nov 2026   Pseudo R-squ.:                 0.01375
+Time:                        02:51:25   Log-Likelihood:            -2.6115e+05
+converged:                       True   LL-Null:                   -2.6479e+05
+Covariance Type:              cluster   LLR p-value:                     0.000
+====================================================================================================================================================================================
+                                                                                                                       coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                           -0.7880      1.226     -0.643      0.521      -3.192       1.616
+C(surface, Treatment(reference="dry"))[T.flood]                                                                     -0.2063      0.124     -1.661      0.097      -0.450       0.037
+C(surface, Treatment(reference="dry"))[T.frost_ice]                                                                 -0.3884      0.041     -9.464      0.000      -0.469      -0.308
+C(surface, Treatment(reference="dry"))[T.snow]                                                                      -0.4808      0.100     -4.825      0.000      -0.676      -0.285
+C(surface, Treatment(reference="dry"))[T.wet_damp]                                                                  -0.1005      0.020     -5.063      0.000      -0.139      -0.062
+C(density_q, Treatment(reference="Q1 lowest"))[T.Q2]                                                                -0.1689      0.021     -7.989      0.000      -0.210      -0.127
+C(density_q, Treatment(reference="Q1 lowest"))[T.Q3]                                                                -0.2154      0.029     -7.446      0.000      -0.272      -0.159
+C(density_q, Treatment(reference="Q1 lowest"))[T.Q4 highest]                                                        -0.2884      0.038     -7.576      0.000      -0.363      -0.214
+C(collision_year)[T.2022]                                                                                            0.0499      0.015      3.263      0.001       0.020       0.080
+C(collision_year)[T.2023]                                                                                            0.0721      0.018      3.900      0.000       0.036       0.108
+C(collision_year)[T.2024]                                                                                            0.0953      0.033      2.901      0.004       0.031       0.160
+C(collision_year)[T.2025]                                                                                            0.0851      0.048      1.781      0.075      -0.009       0.179
+C(collision_injury_based)[T.1]                                                                                       0.3320      0.072      4.589      0.000       0.190       0.474
+C(urban_or_rural_area)[T.2]                                                                                          0.0607      0.034      1.767      0.077      -0.007       0.128
+C(speed_limit)[T.20]                                                                                                -0.5758      1.228     -0.469      0.639      -2.982       1.831
+C(speed_limit)[T.30]                                                                                                -0.5610      1.226     -0.457      0.647      -2.965       1.843
+C(speed_limit)[T.40]                                                                                                -0.4946      1.231     -0.402      0.688      -2.907       1.918
+C(speed_limit)[T.50]                                                                                                -0.3980      1.237     -0.322      0.748      -2.823       2.027
+C(speed_limit)[T.60]                                                                                                -0.2161      1.230     -0.176      0.861      -2.626       2.194
+C(speed_limit)[T.70]                                                                                                -0.6527      1.232     -0.530      0.596      -3.068       1.762
+C(surface, Treatment(reference="dry"))[T.flood]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q2]                 0.3045      0.288      1.056      0.291      -0.261       0.869
+C(surface, Treatment(reference="dry"))[T.frost_ice]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q2]             0.3073      0.091      3.373      0.001       0.129       0.486
+C(surface, Treatment(reference="dry"))[T.snow]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q2]                 -0.0063      0.184     -0.035      0.972      -0.367       0.354
+C(surface, Treatment(reference="dry"))[T.wet_damp]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q2]              0.1384      0.020      6.788      0.000       0.098       0.178
+C(surface, Treatment(reference="dry"))[T.flood]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q3]                 0.5300      0.290      1.826      0.068      -0.039       1.099
+C(surface, Treatment(reference="dry"))[T.frost_ice]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q3]             0.3216      0.083      3.898      0.000       0.160       0.483
+C(surface, Treatment(reference="dry"))[T.snow]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q3]                  0.3157      0.245      1.286      0.198      -0.165       0.797
+C(surface, Treatment(reference="dry"))[T.wet_damp]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q3]              0.1939      0.033      5.865      0.000       0.129       0.259
+C(surface, Treatment(reference="dry"))[T.flood]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q4 highest]         0.0175      0.434      0.040      0.968      -0.833       0.868
+C(surface, Treatment(reference="dry"))[T.frost_ice]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q4 highest]     0.3039      0.090      3.388      0.001       0.128       0.480
+C(surface, Treatment(reference="dry"))[T.snow]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q4 highest]          0.6571      0.208      3.163      0.002       0.250       1.064
+C(surface, Treatment(reference="dry"))[T.wet_damp]:C(density_q, Treatment(reference="Q1 lowest"))[T.Q4 highest]      0.1076      0.024      4.425      0.000       0.060       0.155
+====================================================================================================================================================================================
